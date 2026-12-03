@@ -21,4 +21,4 @@ The developer(s) of [Bot Name] are not responsible for any damages, data loss, s
 6. Changes to These Terms
 These Terms may be updated occasionally. Continued use of the Bot after changes are posted means you accept the updated Terms.
 7. Contact
-If you have questions, bug reports, or concerns regarding these Terms, contact [Your Discord Username / Support Server Link / Email].
+If you have questions, bug reports, or concerns regarding these Terms, contact mr_mafuu(discord username)
